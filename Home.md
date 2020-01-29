@@ -2,6 +2,8 @@
 
 - rvf0068
 - ElIbranOwO
-- PennyG29
-- froyglez
-- co26math
+-PennyG29
+-froyglez
+- NicolDan
+- Claudiahp
+-ChrstianGeovanniRodriguezLeonel
