@@ -6,6 +6,5 @@
 -froyglez
 - NicolDan
 - Claudiahp
-
-
--darkchero
+-ChrstianGeovanniRodriguezLeonel
+- mauriM159
