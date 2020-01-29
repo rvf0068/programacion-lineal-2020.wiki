@@ -4,5 +4,9 @@
 - ElIbranOwO
 -PennyG29
 -froyglez
+- NicolDan
+- Claudiahp
 -ChrstianGeovanniRodriguezLeonel
--jakysan888
+- conjuntovacio
+- sandra867
+- co26math
