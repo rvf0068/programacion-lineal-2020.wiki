@@ -6,8 +6,5 @@
 -froyglez
 - NicolDan
 - Claudiahp
-- FanyMMe
-
-
--darkchero
 -ChrstianGeovanniRodriguezLeonel
+- conjuntovacio
