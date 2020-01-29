@@ -6,9 +6,8 @@
 -froyglez
 - NicolDan
 - Claudiahp
-- ChrstianGeovanniRodriguezLeonel
+-ChrstianGeovanniRodriguezLeonel
 - conjuntovacio
 - sandra867
 - co26math
-- darkchero
-- mauriM159
+- pykusher
