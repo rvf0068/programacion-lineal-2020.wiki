@@ -6,6 +6,8 @@
 -froyglez
 - NicolDan
 - Claudiahp
--ChrstianGeovanniRodriguezLeonel
+- ChrstianGeovanniRodriguezLeonel
 - conjuntovacio
--ReynaYKarem:3
+- sandra867
+- co26math
+- darkchero
