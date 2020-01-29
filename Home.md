@@ -1,20 +1,6 @@
 
 # Usuarios
-
-- rvf0068
-- ElIbranOwO
-- PennyG29
-- froyglez
-- NicolDan
-- Claudiahp
+- Emafriki
+- mauriM159
 - ChrstianGeovanniRodriguezLeonel
 - conjuntovacio
-- sandra867
-- co26math
-- FanyMMe
-- jakysan888
--Amapola878
-- Emafriki
--KaremTosa
-- mauriM159
-- pykusher
