@@ -14,3 +14,4 @@
 - FanyMMe
 -Emafriki
 - mauriM159
+- ChanclasMagicas
