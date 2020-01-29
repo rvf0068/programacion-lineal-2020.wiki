@@ -16,3 +16,4 @@
 -Amapola878
 - NatalyJuFa
 - mauriM159
+- ChanclasMagicas
