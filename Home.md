@@ -3,8 +3,8 @@
 
 - rvf0068
 - ElIbranOwO
--PennyG29
--froyglez
+- PennyG29
+- froyglez
 - NicolDan
 - Claudiahp
 - ChrstianGeovanniRodriguezLeonel
@@ -14,7 +14,6 @@
 - FanyMMe
 - jakysan888
 -Amapola878
-- NatalyJuFa
+- Emafriki
 - mauriM159
-- ChanclasMagicas
-- darkchero
+- pykusher
