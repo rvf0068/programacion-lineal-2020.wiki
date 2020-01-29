@@ -1,6 +1,6 @@
 
 # Usuarios
-
+-  karen1801 
 - rvf0068
 - ElIbranOwO
 - PennyG29
@@ -15,10 +15,10 @@
 - FanyMMe
 - jakysan888
 - Amapola878
-
 - NatalyJuFa
 - mauriM159
 - pykusher
 - aliciaalice8
 - darkchero
-- DianaSB21
+- YadhiraVilleda
+- ChanclasMagicas
