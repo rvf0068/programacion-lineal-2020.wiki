@@ -4,9 +4,5 @@
 - ElIbranOwO
 -PennyG29
 -froyglez
-- NicolDan
-- Claudiahp
 -ChrstianGeovanniRodriguezLeonel
-- conjuntovacio
-- sandra867
-- mauriM159
+-jakysan888
