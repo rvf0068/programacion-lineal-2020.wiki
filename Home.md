@@ -4,5 +4,5 @@
 - jakysan888
 - Emafriki
 - indahorf
-- ElIbranOwO
--ferAzp
+- ChrstianGeovanniRodriguezLeonel
+-YadhiraVilleda
