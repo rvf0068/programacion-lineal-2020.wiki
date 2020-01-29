@@ -1,6 +1,5 @@
 
 # Usuarios
 - Emafriki
-- FanyMMe
--YadhiraVilleda
+- jakysan888
 
