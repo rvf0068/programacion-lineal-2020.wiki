@@ -8,6 +8,4 @@
 - Claudiahp
 -ChrstianGeovanniRodriguezLeonel
 - conjuntovacio
-- sandra867
-- co26math
-- pykusher
+-ReynaYKarem:3
