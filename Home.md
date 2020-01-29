@@ -1,21 +1,7 @@
 
 # Usuarios
 
-- rvf0068
+ -co26math
 - ElIbranOwO
-- PennyG29
-- froyglez
-- NicolDan
-- Claudiahp
-- ChrstianGeovanniRodriguezLeonel
-- conjuntovacio
-- sandra867
-- co26math
-- FanyMMe
-- jakysan888
-- Amapola878
-- NatalyJuFa
-- mauriM159
-- pykusher
-- aliciaalice8
-- darkchero
+- ferAzp
+- edgarmlz 
