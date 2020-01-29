@@ -4,6 +4,6 @@
 - jakysan888
 - Emafriki
 - indahorf
-- ElIbranOwO
--ferAzp
-- NatalyJuFa
+- ChrstianGeovanniRodriguezLeonel
+-YadhiraVilleda
+- ChanclasMagicas
