@@ -4,5 +4,12 @@
 - ElIbranOwO
 -PennyG29
 -froyglez
--ChrstianGeovanniRodriguezLeonel
--jakysan888
+- NicolDan
+- Claudiahp
+- ChrstianGeovanniRodriguezLeonel
+- conjuntovacio
+- sandra867
+- co26math
+- darkchero
+- FanyMMe
+-Emafriki
