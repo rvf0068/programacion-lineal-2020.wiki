@@ -22,3 +22,4 @@
 - darkchero
 - YadhiraVilleda
 - ChanclasMagicas
+- edgarmlz 
