@@ -1,4 +1,3 @@
-
 # Usuarios
 
 - rvf0068
@@ -7,9 +6,11 @@
 -froyglez
 - NicolDan
 - Claudiahp
--ChrstianGeovanniRodriguezLeonel
+- ChrstianGeovanniRodriguezLeonel
 - conjuntovacio
 - sandra867
 - co26math
+- darkchero
 - FanyMMe
-- jakysan888
+-Emafriki
+- mauriM159
