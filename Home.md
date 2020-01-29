@@ -4,4 +4,5 @@
 - jakysan888
 - Emafriki
 - indahorf
-- conjuntovacio
+- ChrstianGeovanniRodriguezLeonel
+-pepemejia
