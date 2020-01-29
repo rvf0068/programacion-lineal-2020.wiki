@@ -4,11 +4,5 @@
 - ElIbranOwO
 -PennyG29
 -froyglez
-- NicolDan
-- Claudiahp
-- ChrstianGeovanniRodriguezLeonel
-- conjuntovacio
-- sandra867
-- co26math
-- darkchero
-- FanyMMe
+-ChrstianGeovanniRodriguezLeonel
+-jakysan888
