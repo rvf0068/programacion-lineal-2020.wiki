@@ -6,4 +6,6 @@
 -froyglez
 - NicolDan
 - Claudiahp
--ChrstianGeovanniRodriguezLeonel
+
+
+-darkchero
